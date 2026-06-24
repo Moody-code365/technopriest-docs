@@ -1,0 +1,65 @@
+site_name: technopriest // docs
+site_url: https://docs.technopriest.net
+site_description: Infrastructure, services and learning notes behind technopriest.net
+site_author: moody
+
+theme:
+  name: material
+  language: ru
+  palette:
+    scheme: slate
+    primary: black
+    accent: cyan
+  font:
+    text: Rajdhani
+    code: JetBrains Mono
+  icon:
+    logo: material/console-line
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - navigation.instant
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Главная: index.md
+  - Infrastructure:
+      - Обзор: infrastructure/index.md
+      - Projects pipeline: infrastructure/projects-pipeline.md
+      - Email routing: infrastructure/email-routing.md
+  - Services:
+      - Обзор: services/index.md
+      - ScrapperAD: services/scrapperad.md
+      - TimeMateBot: services/timematebot.md
+      - TengeBot: services/tengebot.md
+      - PC Builder Bot: services/pcbuilderbot.md
+  - Learning notes: learning-notes/index.md
+  - Runbooks: runbooks/index.md

@@ -1,0 +1,32 @@
+/* match technopriest.net — deep navy bg + cyan accent */
+:root {
+  --md-accent-fg-color: #2ce8df;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #070b12;
+  --md-default-fg-color: #dbe5ef;
+  --md-default-fg-color--light: #b3c0cd;
+  --md-default-fg-color--lighter: #8493a2;
+  --md-primary-fg-color: #070b12;
+  --md-code-bg-color: #0f1825;
+  --md-typeset-a-color: #2ce8df;
+  --md-accent-fg-color: #2ce8df;
+}
+
+/* brighter headings */
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2,
+[data-md-color-scheme="slate"] .md-typeset h3 {
+  color: #eef4f9;
+}
+
+/* subtle cyan glow under the header */
+.md-header {
+  border-bottom: 1px solid rgba(44, 232, 223, 0.12);
+}
+
+/* code blocks a touch closer to the terminal vibe */
+.md-typeset pre > code {
+  border: 1px solid rgba(44, 232, 223, 0.08);
+}
