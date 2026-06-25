@@ -55,7 +55,6 @@ nav:
       - Обзор: infrastructure/index.md
       - Projects pipeline: infrastructure/projects-pipeline.md
       - Email routing: infrastructure/email-routing.md
-      - DNS: infrastructure/dns.md
   - Services:
       - Обзор: services/index.md
       - ScrapperAD: services/scrapperad.md
