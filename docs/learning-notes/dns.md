@@ -60,10 +60,3 @@ CNAME → technopriest-docs.pages.dev   (Cloudflare Pages)
 dig docs.technopriest.net        # полный ответ DNS
 dig docs.technopriest.net +short # только IP/значение
 nslookup docs.technopriest.net   # альтернатива dig (Windows)
-
-
----
-
-### `docs/runbooks/add-article.md`
-
-```markdown

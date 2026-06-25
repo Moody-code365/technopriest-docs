@@ -68,10 +68,3 @@ A, B — коммиты в main. C, D — работа в ветке. E — merg
 Хочу отменить git add	git restore --staged <файл>
 Забыл что-то добавить в последний коммит	git add <файл> && git commit --amend (только если ещё не пушил)
 Хочу посмотреть что изменилось	git diff
-
-
----
-
-### `docs/learning-notes/dns.md`
-
-```markdown
