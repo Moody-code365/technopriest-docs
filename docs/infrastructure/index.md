@@ -8,8 +8,3 @@
   Cloudflare Worker + KV.
 - [Email routing](email-routing.md) — почта на своём домене без своего почтового сервера.
 
-## На очереди
-
-- Homelab: Proxmox на двух нодах
-- Remote access: Tailscale + Cloudflare Tunnel
-- Live metrics: push-модель из лаба на Worker

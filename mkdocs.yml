@@ -61,5 +61,10 @@ nav:
       - TimeMateBot: services/timematebot.md
       - TengeBot: services/tengebot.md
       - PC Builder Bot: services/pcbuilderbot.md
-  - Learning notes: learning-notes/index.md
-  - Runbooks: runbooks/index.md
+  - Learning notes: 
+      - Обзор: learning-notes/index.md
+      - dns: learning-notes/dns.md
+      - git: learning-notes/git.md
+  - Runbooks: 
+      - Обзор: runbooks/index.md
+      - Добавление страницы: runbooks/add-article.md

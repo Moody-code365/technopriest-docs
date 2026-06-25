@@ -9,6 +9,3 @@
 | [TengeBot](tengebot.md) | Автоконвертация сумм тенге → USD прямо в чате | активный |
 | [PC Builder Bot](pcbuilderbot.md) | Сборка ПК под бюджет, AI + алгоритм | архив / WIP |
 
-## На очереди
-
-- AdGuard Home
